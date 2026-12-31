@@ -17,10 +17,11 @@ The programs and data of the companion paper
 
 are in the repository [Crossing-Periodic-Orbits](https://github.com/Abdoulaye2210/Crossing-Periodic-Orbits).
 
-![Three proved periodic orbits of the random network and its return map](docs/orbits.png)
+<p align="center"><img src="docs/orbits.png" width="680" alt="Three proved periodic orbits of the random network and its return map"></p>
 
-*Three of the proved periodic orbits of the random network with 24 units, and its return map with the letters A, B and C
-(Figure 1 of the paper).*
+*Three of the proved periodic orbits of the random network with 24 units on two principal components, over a simulated trajectory, and the
+return map with the letters A, B and C and the path of the orbit AABAC, as in Figure 1 of the paper. The program `docs/orbits.py` draws this
+picture from the files in `results/` and `data/`.*
 
 ## What is proved
 
