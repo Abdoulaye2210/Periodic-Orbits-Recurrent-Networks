@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the paper listed under preferred-citation."
+type: software
+title: "Unstable periodic orbits of chaotic recurrent networks: programs and data"
+abstract: "Networks, programs and stored data for the search and the computer-assisted proofs of 730 periodic orbits of recurrent networks."
+authors:
+  - family-names: Thiam
+    given-names: Abdoulaye
+    affiliation: "School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA"
+repository-code: "https://github.com/Abdoulaye2210/Periodic-Orbits-Recurrent-Networks"
+license: MIT
+version: 1.0.0
+keywords:
+  - "computer-assisted proofs"
+  - "interval arithmetic"
+  - "unstable periodic orbits"
+  - "recurrent neural networks"
+  - "symbolic dynamics"
+  - "Poincare maps"
+  - "machine learning"
+  - "chaos"
+preferred-citation:
+  type: unpublished
+  status: preprint
+  title: "Computer-assisted proofs and search with linear and learned return maps for unstable periodic orbits of chaotic recurrent networks"
+  authors:
+    - family-names: Thiam
+      given-names: Abdoulaye
+  year: 2026
+  notes: "Preprint"
