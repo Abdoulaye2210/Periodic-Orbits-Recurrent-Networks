@@ -1,0 +1,71 @@
+{
+ "close": {
+  "1": {
+   "runs": 60,
+   "orbits": 1
+  },
+  "2": {
+   "runs": 60,
+   "orbits": 1
+  },
+  "3": {
+   "runs": 60,
+   "orbits": 7
+  },
+  "4": {
+   "runs": 60,
+   "orbits": 14
+  },
+  "5": {
+   "runs": 60,
+   "orbits": 12
+  },
+  "6": {
+   "runs": 60,
+   "orbits": 2
+  },
+  "7": {
+   "runs": 60,
+   "orbits": 14
+  },
+  "8": {
+   "runs": 60,
+   "orbits": 7
+  }
+ },
+ "learned1": {
+  "1": {
+   "runs": 2,
+   "orbits": 1
+  },
+  "2": {
+   "runs": 4,
+   "orbits": 1
+  },
+  "3": {
+   "runs": 2,
+   "orbits": 2
+  },
+  "4": {
+   "runs": 11,
+   "orbits": 8
+  },
+  "5": {
+   "runs": 12,
+   "orbits": 10
+  },
+  "6": {
+   "runs": 9,
+   "orbits": 5
+  },
+  "7": {
+   "runs": 28,
+   "orbits": 21
+  },
+  "8": {
+   "runs": 42,
+   "orbits": 32
+  }
+ },
+ "note": "searches for the three-cell network (section points from a Runge-Kutta trajectory, grid-free Newton searches of the two-dimensional latent map)"
+}
