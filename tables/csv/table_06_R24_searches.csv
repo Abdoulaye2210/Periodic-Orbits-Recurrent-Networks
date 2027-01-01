@@ -1,0 +1,12 @@
+first guesses,error,training,runs,converged,orbits,k=13,evaluations,time
+close returns,,,780,775,69,18,3726,39
+random segments,,,260,154 to 167,53 to 61,7 to 10,8462 to 9560,83 to 126
+linear coordinate,2.1,,157,157,157,54,669,14
+position along the curve,1.8,,157,157,157,54,653,14
+kernel principal component,40.7,3,8,8,2,0,36,4
+"linear coordinate, neural map",2.2,27 to 34,159,157,157,54,1126 to 1156,53 to 55
+learned latent map,1.5,45 to 48,163,157,157,54,1998 to 2086,73 to 82
+"learned, rollout loss",1.6 to 10.4,120 to 123,107 to 149,95 to 145,61 to 144,17 to 49,1521 to 3782,142 to 181
+fitted to the second trajectory,,,,,,,,
+linear coordinate,2.1,,157,157,157,54,668,13
+learned latent map,1.5,49,169,157,157,54,3423,117
