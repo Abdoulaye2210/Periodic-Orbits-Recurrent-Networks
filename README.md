@@ -5,7 +5,7 @@ Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, C
 This repository belongs to the paper
 
 > A. Thiam, *Computer-assisted proofs and search with linear and learned return maps for unstable periodic orbits of
-> chaotic recurrent networks*, preprint, 2026.
+> chaotic recurrent networks*, preprint, 2027.
 
 It contains the networks, the programs of the searches and of the proofs, and the data of all the proved orbits. One command checks
 all the proofs again.
@@ -13,7 +13,7 @@ all the proofs again.
 The programs and data of the companion paper
 
 > A. Thiam, *Computer-assisted proofs with certified itineraries and Floquet multipliers for crossing periodic orbits of
-> piecewise-smooth systems*, preprint, 2026
+> piecewise-smooth systems*, preprint, 2027
 
 are in the repository [Crossing-Periodic-Orbits](https://github.com/Abdoulaye2210/Crossing-Periodic-Orbits).
 
@@ -34,9 +34,11 @@ picture from the files in `results/` and `data/`.*
 
 ## Contents
 
-1. `tables/` the tables of the paper as files: `tab_*.tex` and `numbers.tex` are written by `make_tables.py`, and `printed_tables.tex`
+1. `figures/` the eight figures of the paper as PDF and PNG files. [This page](figures/README.md) shows all of them.
+2. `tables/` the tables of the paper. [This page](tables/README.md) shows all of them, and `tables/csv/` contains each of them as a CSV file.
+   The LaTeX files `tab_*.tex` and `numbers.tex` are written by `make_tables.py`, and `printed_tables.tex`
    contains the tables as they are printed in the paper (a few of them in another arrangement, with the same numbers).
-2. `code/plnet/` the library.
+3. `code/plnet/` the library.
    1. `nets.py` the networks with rational weights: the random networks and the three-cell network Z3.
    2. `cap.py` the computer-assisted proofs in ball arithmetic: shooting map with exact exponentials of the active units
       (Theorem 3.1, Lemma 3.2), itinerary certificate (Theorem 3.4), Floquet multipliers (Theorem 3.7).
@@ -47,7 +49,7 @@ picture from the files in `results/` and `data/`.*
    5. `search.py` the multiple shooting Newton method, close returns, bookkeeping of distinct orbits.
    6. `learn.py` the encoder, decoder and latent map (small multilayer perceptrons written with NumPy) and their training.
    7. `flow.py`, `sim.c`, `fastsim.py` an older floating point flow and a Runge-Kutta simulation (used for some figures).
-3. `code/scripts/`
+4. `code/scripts/`
    1. `config.py` the networks R24 and Z3, their sections and the parameters of the searches.
    2. `make_data.py` section points of a long trajectory.
    3. `searches.py NAME METHOD ...` all searches of Sections 5.5 and 5.6; `results/searches_NAME.json`.
@@ -71,10 +73,10 @@ picture from the files in `results/` and `data/`.*
    14. `test_statements.py` compares the formulas and lemmas of Sections 2 to 5 with second computations on examples (a few minutes on
        one core); not part of the proofs.
    15. `old/` the programs of the grid search of Appendix E.
-4. `data/` weights of the networks (`net_*.json`) and section points (`sec_*.npz`; `sec_R24b.npz` is the second trajectory,
+5. `data/` weights of the networks (`net_*.json`) and section points (`sec_*.npz`; `sec_R24b.npz` is the second trajectory,
    `sec_R24c.npz` the section {z_5 = -1}), the distributions of Figure 2 (`measure_*.npz`), and the section points of the
    random networks of Figure 7 (`sections_ensemble.npz`; `make_figures.py` computes this file again if it is missing).
-5. `results/` the results of the searches and the certificates (`certified_*.json` and `networks/*_orbits.json`), which
+6. `results/` the results of the searches and the certificates (`certified_*.json` and `networks/*_orbits.json`), which
    contain for each orbit its itinerary and numerical solution in hexadecimal notation, the radius of the proof, and the
    enclosures of the period, of the section points and of the multipliers.
 
@@ -134,12 +136,12 @@ The figures are written to `figs/`, the tables to `tables/`.
 Please cite the paper:
 
 ```bibtex
-@unpublished{Thiam2026RecurrentNetworks,
+@unpublished{Thiam2027RecurrentNetworks,
   author = {Thiam, Abdoulaye},
   title  = {Computer-assisted proofs and search with linear and learned return maps
             for unstable periodic orbits of chaotic recurrent networks},
   note   = {Preprint},
-  year   = {2026}
+  year   = {2027}
 }
 ```
 
