@@ -4,6 +4,7 @@
 
 This page shows the 11 numbered tables of the paper. Each of them is also a CSV file in `csv/`, with plain names and numbers such as `2.8e-13`; the words of the orbits
 are to be read as text there, since some of them begin with the digit 0. The files `tab_*.tex`, `numbers.tex` and `printed_tables.tex` are the LaTeX tables.
+The tables are published under the license [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Table 1
 
