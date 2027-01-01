@@ -18,7 +18,7 @@ Numerical data of the attractors of $R24$ and $Z3$: Lyapunov exponents, Lyapunov
 
 The network $R24$: number of cycles with $k$ points of the one-dimensional map $\psi$, number of the proved orbits with $k$ crossings, smallest and largest number $M$ of switching events per period, smallest and largest modulus of the unstable multiplier $\mu_1$, and number of orbits found by close returns, which were used for $k\le13$. [CSV](csv/table_02_R24_orbits.csv)
 
-| k | cycles of ψ | orbits | M | |μ<sub>1</sub>| | close returns |
+| k | cycles of ψ | orbits | M | \|μ<sub>1</sub>\| | close returns |
 |---|---|---|---|---|---|
 | 1 | 1 | 1 | 8 | 2.33 | 1 |
 | 2 | 1 | 1 | 16 | 3.76 | 1 |
@@ -56,7 +56,7 @@ The network $R24$: number $O_k$ of proved orbits with $k$ crossings, number $N_k
 
 The network $R24$: number $N_k$ of fixed points of $P^k$ on the proved orbits, sum $\Gamma_k$, weighted average $\lambda^{(k)}$, average with equal weights divided by $\bar T$, and largest difference between the distribution function of the first principal component along a trajectory and over the fixed points of $P^k$, with the weights $1/\lvert \Lambda\rvert$ and with equal weights. [CSV](csv/table_04_R24_averages.csv)
 
-| k | N<sub>k</sub> | Γ<sub>k</sub> | average of log |Λ|: λ<sup>(k)</sup> | average of log |Λ|: equal weights | distance of distributions: weights 1/|Λ| | distance of distributions: equal weights |
+| k | N<sub>k</sub> | Γ<sub>k</sub> | average of log \|Λ\|: λ<sup>(k)</sup> | average of log \|Λ\|: equal weights | distance of distributions: weights 1/\|Λ\| | distance of distributions: equal weights |
 |---|---|---|---|---|---|---|
 | 1 | 1 | 0.429 | 0.1262 | 0.1182 | 0.551 | 0.551 |
 | 2 | 3 | 0.716 | 0.0995 | 0.1010 | 0.205 | 0.218 |
@@ -128,7 +128,7 @@ The network $R24$, section $\{z_5=-1\}$, $k\le10$: the same quantities as in Tab
 
 The network $Z3$: Newton runs and distinct orbits obtained by close returns and by the learned map, number of proved orbits in the union, number $M$ of switching events per period, and modulus of the unstable multiplier. [CSV](csv/table_08_Z3_orbits.csv)
 
-| k | close returns: runs | close returns: orbits | learned map: runs | learned map: orbits | proved | M | |μ<sub>1</sub>| |
+| k | close returns: runs | close returns: orbits | learned map: runs | learned map: orbits | proved | M | \|μ<sub>1</sub>\| |
 |---|---|---|---|---|---|---|---|
 | 1 | 60 | 1 | 2 | 1 | 1 | 6 | 2.96 |
 | 2 | 60 | 1 | 4 | 1 | 1 | 12 | 7.99 |
