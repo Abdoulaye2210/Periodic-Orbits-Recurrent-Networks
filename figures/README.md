@@ -4,6 +4,7 @@
 
 Each figure is given as a PDF file, as it is printed in the paper, and as a PNG file. The programs `code/scripts/make_figures.py` and `pubstyle.py` draw them
 from the stored data and write new copies to `figs/`. Please cite the paper when you use a figure.
+The figures are published under the license [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Figure 1
 
