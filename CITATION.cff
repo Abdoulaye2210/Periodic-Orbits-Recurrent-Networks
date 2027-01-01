@@ -8,7 +8,7 @@ authors:
     given-names: Abdoulaye
     affiliation: "School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA"
 repository-code: "https://github.com/Abdoulaye2210/Periodic-Orbits-Recurrent-Networks"
-license: MIT
+license: CC-BY-4.0
 version: 1.0.0
 keywords:
   - "computer-assisted proofs"
