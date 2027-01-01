@@ -158,4 +158,9 @@ The programs and data can be cited as
 
 ## License
 
-© 2026 Abdoulaye Thiam. The programs, the data, the tables and the figures of this repository are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see the file `LICENSE`. Everybody may use, change and share them, on the condition that the author is named.
+Copyright 2026, 2027 Abdoulaye Thiam.
+
+Everything in this repository (programs, data, results, figures and tables) is published under the license
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+You may use, share and change the material if you name the author, give a link to the license and say what you changed.
+The full text of the license is in the file `LICENSE`.
