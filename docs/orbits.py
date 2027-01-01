@@ -16,14 +16,15 @@ from matplotlib.lines import Line2D
 from scipy.linalg import expm
 
 ROOT = Path(__file__).resolve().parents[1]
-COLOR = ("#0072BD", "#D95319", "#4B8A12")     # letters A, B, C
-PURPLE, PALE, DASH = "#7E2F8E", "#D3D8DB", (0, (5, 2.6))
+COLOR = ("#56B4E9", "#F28C6A", "#7CC47F")     # letters A, B, C
+PURPLE, PALE, DASH = "#B79AD6", "#DADFE2", (0, (5, 2.6))
+INK, DARK = "#3A3F44", "#667077"                        # letters; reference lines and marks
 plt.rcParams.update({
     "font.family": "serif", "font.serif": ["cmr10"], "mathtext.fontset": "cm", "axes.formatter.use_mathtext": True,
     "font.size": 12, "axes.labelsize": 13, "axes.titlesize": 12.5, "legend.fontsize": 11.5, "xtick.labelsize": 10.5, "ytick.labelsize": 10.5,
-    "xtick.direction": "in", "ytick.direction": "in", "xtick.top": True, "ytick.right": True, "xtick.minor.visible": True, "ytick.minor.visible": True,
-    "xtick.major.size": 6, "ytick.major.size": 6, "xtick.minor.size": 3, "ytick.minor.size": 3,
-    "legend.fancybox": False, "legend.edgecolor": "black", "legend.framealpha": 1.0})
+    "axes.linewidth": 0.7, "axes.edgecolor": "#8A9095", "axes.labelcolor": INK, "text.color": INK,
+    "xtick.color": "#8A9095", "ytick.color": "#8A9095", "xtick.labelcolor": INK, "ytick.labelcolor": INK, "xtick.major.width": 0.7, "ytick.major.width": 0.7,
+    "axes.grid": True, "grid.color": "#E9ECEE", "grid.linewidth": 0.7, "axes.axisbelow": True, "lines.solid_capstyle": "round", "legend.frameon": False})
 
 
 def panel(fig, left, bottom, width, height):
@@ -33,10 +34,9 @@ def panel(fig, left, bottom, width, height):
 
 
 def legend(fig, handles, y, **options):
-    """Legend in a thin box below the axes; y is its upper side in inches."""
+    """Legend below the axes; y is its upper side in inches."""
     w, h = fig.get_size_inches()
-    box = fig.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.515, y / h), ncols=len(handles), borderaxespad=0, borderpad=0.5, **options)
-    box.get_frame().set_linewidth(0.7)
+    fig.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.515, y / h), ncols=len(handles), borderaxespad=0, borderpad=0.5, **options)
 
 
 def direction(ax, x, y, at, color, size=12):
@@ -113,7 +113,7 @@ for n, w in enumerate(("A", "AB", "AABAC")):
     seen = {}
     for z in loops(proved[w]):
         l = int(np.searchsorted(turn, coordinate(z[0])[0])); q = plane(z); ax.plot(*q.T, color=COLOR[l], lw=2.0, zorder=3); seen.setdefault(l, q)
-    ax.plot(*plane(proved[w]["section_points"]).T, "o", color="black", ms=5.5, zorder=6)
+    ax.plot(*plane(proved[w]["section_points"]).T, "o", color=DARK, ms=5.5, zorder=6)
     ax.set(xlim=(a[:, 0].min() - dx, a[:, 0].max() + dx), ylim=(a[:, 1].min() - dy, a[:, 1].max() + dy), xlabel="first component", yticks=[-0.5, 0, 0.5, 1])
     ax.set_ylabel("second component" if column == 0 else "", labelpad=1)
     for l, q in seen.items():
@@ -124,9 +124,9 @@ ax = panel(fig, 4.02, 1.2, 2.85, 2.6)
 size = v.std(); x, y, (c1, c2) = v[:-1] / size, v[1:] / size, turn / size
 for l, i in enumerate((x < c1, (x >= c1) & (x < c2), x >= c2)):
     ax.plot(x[i], y[i], ".", color=COLOR[l], ms=4.2, mew=0, zorder=3, rasterized=True)
-ax.plot([-2, 3], [-2, 3], color="black", lw=1.0, zorder=1)
+ax.plot([-2, 3], [-2, 3], color=DARK, lw=1.0, zorder=1)
 for c in (c1, c2):
-    ax.axvline(c, color="black", lw=1.0, ls=DASH, zorder=1)
+    ax.axvline(c, color=DARK, lw=1.0, ls=DASH, zorder=1)
 w = coordinate(proved["AABAC"]["section_points"]) / size; w = np.r_[w, w[0]]
 path = np.array([(w[0], w[0])] + [p for q, r in zip(w[:-1], w[1:]) for p in ((q, r), (r, r))])
 ax.plot(*path.T, color=PURPLE, lw=1.5, zorder=4)
@@ -140,6 +140,6 @@ for letter, p, c in zip("ABC", ((x.min() + c1) / 2, (c1 + c2) / 2, (c2 + x.max()
     ax.text(p, top - 0.27, letter, color=c, ha="center", va="center", fontsize=13)
 ax.set_title("(d) return map", loc="left")
 line = lambda color, label, width=2.2, **more: Line2D([], [], color=color, lw=width, label=label, **more)
-legend(fig, [line(c, f"loop {n}") for c, n in zip(COLOR, "ABC")] + [line("black", "section", 0, marker="o", ms=5.5), line(PURPLE, "path of AABAC", 1.5), line(PALE, "attractor", 3)],
+legend(fig, [line(c, f"loop {n}") for c, n in zip(COLOR, "ABC")] + [line(DARK, "section", 0, marker="o", ms=5.5), line(PURPLE, "path of AABAC", 1.5), line(PALE, "attractor", 3)],
        0.5, columnspacing=0.85, handlelength=1.5, handletextpad=0.4)
 fig.savefig(ROOT / "docs" / "orbits.png", dpi=240)
