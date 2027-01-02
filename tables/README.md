@@ -57,23 +57,25 @@ The network $R24$: number $O_k$ of proved orbits with $k$ crossings, number $N_k
 
 The network $R24$: number $N_k$ of fixed points of $P^k$ on the proved orbits, sum $\Gamma_k$, weighted average $\lambda^{(k)}$, average with equal weights divided by $\bar T$, and largest difference between the distribution function of the first principal component along a trajectory and over the fixed points of $P^k$, with the weights $1/\lvert \Lambda\rvert$ and with equal weights. [CSV](csv/table_04_R24_averages.csv)
 
-| k | N<sub>k</sub> | Γ<sub>k</sub> | average of log \|Λ\|: λ<sup>(k)</sup> | average of log \|Λ\|: equal weights | distance of distributions: weights 1/\|Λ\| | distance of distributions: equal weights |
-|---|---|---|---|---|---|---|
-| 1 | 1 | 0.429 | 0.1262 | 0.1182 | 0.551 | 0.551 |
-| 2 | 3 | 0.716 | 0.0995 | 0.1010 | 0.205 | 0.218 |
-| 3 | 1 | 0.079 | 0.1262 | 0.1182 | 0.551 | 0.551 |
-| 4 | 7 | 0.431 | 0.0974 | 0.0981 | 0.146 | 0.146 |
-| 5 | 21 | 2.448 | 0.0551 | 0.0659 | 0.093 | 0.068 |
-| 6 | 15 | 0.228 | 0.0980 | 0.0980 | 0.138 | 0.138 |
-| 7 | 29 | 0.613 | 0.0726 | 0.0831 | 0.153 | 0.142 |
-| 8 | 47 | 0.496 | 0.0735 | 0.0872 | 0.170 | 0.123 |
-| 9 | 109 | 1.192 | 0.0638 | 0.0776 | 0.084 | 0.074 |
-| 10 | 183 | 1.478 | 0.0598 | 0.0771 | 0.046 | 0.056 |
-| 11 | 265 | 1.114 | 0.0605 | 0.0798 | 0.036 | 0.079 |
-| 12 | 415 | 0.676 | 0.0696 | 0.0819 | 0.076 | 0.088 |
-| 13 | 703 | 0.669 | 0.0692 | 0.0817 | 0.046 | 0.086 |
-| 14 | 1263 | 1.033 | 0.0636 | 0.0796 | 0.036 | 0.072 |
-| 15 | 2061 | 1.003 | 0.0632 | 0.0800 | 0.025 | 0.071 |
+<table>
+<tr><th rowspan="2">k</th><th rowspan="2">N<sub>k</sub></th><th rowspan="2">Γ<sub>k</sub></th><th colspan="2">average of log |Λ|</th><th colspan="2">distance of distributions</th></tr>
+<tr><th>λ<sup>(k)</sup></th><th>equal weights</th><th>weights 1/|Λ|</th><th>equal weights</th></tr>
+<tr><td>1</td><td>1</td><td>0.429</td><td>0.1262</td><td>0.1182</td><td>0.551</td><td>0.551</td></tr>
+<tr><td>2</td><td>3</td><td>0.716</td><td>0.0995</td><td>0.1010</td><td>0.205</td><td>0.218</td></tr>
+<tr><td>3</td><td>1</td><td>0.079</td><td>0.1262</td><td>0.1182</td><td>0.551</td><td>0.551</td></tr>
+<tr><td>4</td><td>7</td><td>0.431</td><td>0.0974</td><td>0.0981</td><td>0.146</td><td>0.146</td></tr>
+<tr><td>5</td><td>21</td><td>2.448</td><td>0.0551</td><td>0.0659</td><td>0.093</td><td>0.068</td></tr>
+<tr><td>6</td><td>15</td><td>0.228</td><td>0.0980</td><td>0.0980</td><td>0.138</td><td>0.138</td></tr>
+<tr><td>7</td><td>29</td><td>0.613</td><td>0.0726</td><td>0.0831</td><td>0.153</td><td>0.142</td></tr>
+<tr><td>8</td><td>47</td><td>0.496</td><td>0.0735</td><td>0.0872</td><td>0.170</td><td>0.123</td></tr>
+<tr><td>9</td><td>109</td><td>1.192</td><td>0.0638</td><td>0.0776</td><td>0.084</td><td>0.074</td></tr>
+<tr><td>10</td><td>183</td><td>1.478</td><td>0.0598</td><td>0.0771</td><td>0.046</td><td>0.056</td></tr>
+<tr><td>11</td><td>265</td><td>1.114</td><td>0.0605</td><td>0.0798</td><td>0.036</td><td>0.079</td></tr>
+<tr><td>12</td><td>415</td><td>0.676</td><td>0.0696</td><td>0.0819</td><td>0.076</td><td>0.088</td></tr>
+<tr><td>13</td><td>703</td><td>0.669</td><td>0.0692</td><td>0.0817</td><td>0.046</td><td>0.086</td></tr>
+<tr><td>14</td><td>1263</td><td>1.033</td><td>0.0636</td><td>0.0796</td><td>0.036</td><td>0.072</td></tr>
+<tr><td>15</td><td>2061</td><td>1.003</td><td>0.0632</td><td>0.0800</td><td>0.025</td><td>0.071</td></tr>
+</table>
 
 ## Table 5
 
@@ -129,17 +131,19 @@ The network $R24$, section $\{z_5=-1\}$, $k\le10$: the same quantities as in Tab
 
 The network $Z3$: Newton runs and distinct orbits obtained by close returns and by the learned map, number of proved orbits in the union, number $M$ of switching events per period, and modulus of the unstable multiplier. [CSV](csv/table_08_Z3_orbits.csv)
 
-| k | close returns: runs | close returns: orbits | learned map: runs | learned map: orbits | proved | M | \|μ<sub>1</sub>\| |
-|---|---|---|---|---|---|---|---|
-| 1 | 60 | 1 | 2 | 1 | 1 | 6 | 2.96 |
-| 2 | 60 | 1 | 4 | 1 | 1 | 12 | 7.99 |
-| 3 | 60 | 7 | 2 | 2 | 7 | 18 to 72 | 21.2 to 9.86·10<sup>4</sup> |
-| 4 | 60 | 14 | 11 | 8 | 18 | 24 to 96 | 6.61 to 1.09·10<sup>4</sup> |
-| 5 | 60 | 12 | 12 | 10 | 15 | 30 to 88 | 14.3 to 1.14·10<sup>3</sup> |
-| 6 | 60 | 2 | 9 | 5 | 7 | 36 to 84 | 6.61 to 1.24·10<sup>5</sup> |
-| 7 | 60 | 14 | 28 | 21 | 32 | 42 to 130 | 44.3 to 4.17·10<sup>5</sup> |
-| 8 | 60 | 7 | 42 | 32 | 38 | 48 to 134 | 54.8 to 1.45·10<sup>6</sup> |
-| total | 480 | 58 | 110 | 80 | 119 |  |  |
+<table>
+<tr><th rowspan="2">k</th><th colspan="2">close returns</th><th colspan="2">learned map</th><th rowspan="2">proved</th><th rowspan="2">M</th><th rowspan="2">|μ<sub>1</sub>|</th></tr>
+<tr><th>runs</th><th>orbits</th><th>runs</th><th>orbits</th></tr>
+<tr><td>1</td><td>60</td><td>1</td><td>2</td><td>1</td><td>1</td><td>6</td><td>2.96</td></tr>
+<tr><td>2</td><td>60</td><td>1</td><td>4</td><td>1</td><td>1</td><td>12</td><td>7.99</td></tr>
+<tr><td>3</td><td>60</td><td>7</td><td>2</td><td>2</td><td>7</td><td>18 to 72</td><td>21.2 to 9.86·10<sup>4</sup></td></tr>
+<tr><td>4</td><td>60</td><td>14</td><td>11</td><td>8</td><td>18</td><td>24 to 96</td><td>6.61 to 1.09·10<sup>4</sup></td></tr>
+<tr><td>5</td><td>60</td><td>12</td><td>12</td><td>10</td><td>15</td><td>30 to 88</td><td>14.3 to 1.14·10<sup>3</sup></td></tr>
+<tr><td>6</td><td>60</td><td>2</td><td>9</td><td>5</td><td>7</td><td>36 to 84</td><td>6.61 to 1.24·10<sup>5</sup></td></tr>
+<tr><td>7</td><td>60</td><td>14</td><td>28</td><td>21</td><td>32</td><td>42 to 130</td><td>44.3 to 4.17·10<sup>5</sup></td></tr>
+<tr><td>8</td><td>60</td><td>7</td><td>42</td><td>32</td><td>38</td><td>48 to 134</td><td>54.8 to 1.45·10<sup>6</sup></td></tr>
+<tr><td>total</td><td>480</td><td>58</td><td>110</td><td>80</td><td>119</td><td></td><td></td></tr>
+</table>
 
 ## Table 9
 
