@@ -27,10 +27,10 @@ picture from the files in `results/` and `data/`.*
 
 | Network | Orbits | In the paper | Files |
 |---|---|---|---|
-| Random network R24 with 24 units | 381 orbits, or 762 with their mirror images | Theorem 1.1 | `results/certified_R24.json` |
-| Three-cell network Z3 | 119 orbits | Theorem 1.2 | `results/certified_ZN3.json` |
-| Network L24 trained on the Lorenz system | 39 orbits, one for every word of length two to seven | Theorem 1.3 | `results/certified_L24.json` |
-| 18 random networks with 24, 48 and 96 units | 191 orbits | Theorem 5.2 | `results/networks/*_orbits.json` |
+| Random network R24 with 24 units | 381 orbits, or 762 with their mirror images | Theorem&nbsp;1.1 | `results/certified_R24.json` |
+| Three-cell network Z3 | 119 orbits | Theorem&nbsp;1.2 | `results/certified_ZN3.json` |
+| Network L24 trained on the Lorenz system | 39 orbits, one for every word of length two to seven | Theorem&nbsp;1.3 | `results/certified_L24.json` |
+| 18 random networks with 24, 48 and 96 units | 191 orbits | Theorem&nbsp;5.2 | `results/networks/*_orbits.json` |
 
 ## Contents
 
@@ -74,7 +74,7 @@ picture from the files in `results/` and `data/`.*
        one core); not part of the proofs.
    15. `old/` the programs of the grid search of Appendix E.
 5. `data/` weights of the networks (`net_*.json`) and section points (`sec_*.npz`; `sec_R24b.npz` is the second trajectory,
-   `sec_R24c.npz` the section {z_5 = -1}), the distributions of Figure 2 (`measure_*.npz`), and the section points of the
+   `sec_R24c.npz` the section $`\{z_5 = -1\}`$), the distributions of Figure 2 (`measure_*.npz`), and the section points of the
    random networks of Figure 7 (`sections_ensemble.npz`; `make_figures.py` computes this file again if it is missing).
 6. `results/` the results of the searches and the certificates (`certified_*.json` and `networks/*_orbits.json`), which
    contain for each orbit its itinerary and numerical solution in hexadecimal notation, the radius of the proof, and the
@@ -118,15 +118,19 @@ that failed. `python3 audit_figures.py R24 Z3` checks single figures; the names 
 
     cd code/scripts
     python3 make_data.py R24 R24c; python3 make_data.py R24 --second
-    python3 searches.py R24 linear --K 15 --label linear15      # words up to length 15
+    python3 searches.py R24 linear --K 15 --label linear15                     # words up to length 15
     python3 certify_all.py R24
     python3 averages.py traj; python3 averages.py orbits
-    python3 searches.py R24 close random1 linear curve kernel1 linear_nn1 learned1 rollout1 --K 13       # and other seeds
+    python3 searches.py R24 close random1 linear curve kernel1 \
+            linear_nn1 learned1 rollout1 --K 13                                # and other seeds
     python3 searches.py R24 linear learned1 --data B --K 13
-    python3 searches.py R24c close random1 linear curve kernel1 linear_nn1 learned1 rollout1 --K 10
+    python3 searches.py R24c close random1 linear curve kernel1 \
+            linear_nn1 learned1 rollout1 --K 10
     python3 second_trajectory.py; python3 missing_words.py
-    python3 ensemble.py survey 24 48 96; python3 ensemble.py exponents; python3 ensemble.py run E24 E48 E96
-    python3 trained.py train; python3 trained.py orbits 7; python3 trained.py prove; python3 trained.py lorenz
+    python3 ensemble.py survey 24 48 96; python3 ensemble.py exponents
+    python3 ensemble.py run E24 E48 E96
+    python3 trained.py train; python3 trained.py orbits 7
+    python3 trained.py prove; python3 trained.py lorenz
     python3 make_tables.py; python3 make_figures.py
 
 The figures are written to `figs/`, the tables to `tables/`.
@@ -151,7 +155,8 @@ The programs and data can be cited as
 @misc{Thiam2026RecurrentNetworksCode,
   author       = {Thiam, Abdoulaye},
   title        = {Unstable periodic orbits of chaotic recurrent networks: programs and data},
-  howpublished = {GitHub repository, \url{https://github.com/Abdoulaye2210/Periodic-Orbits-Recurrent-Networks}},
+  howpublished = {GitHub repository,
+                  \url{https://github.com/Abdoulaye2210/Periodic-Orbits-Recurrent-Networks}},
   year         = {2026}
 }
 ```
